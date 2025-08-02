@@ -1,0 +1,122 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterAdmin.master.cs" Inherits="MasterAdmin" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+      <style type="text/css">
+        .auto-style1 {
+            height: 107px;
+            width: 187px;
+        }
+        
+          .header {
+              font-family: "Times New Roman", Times, serif;
+              font-size: xx-large;
+              font-weight: bolder;
+              color: #FFFFFF;
+          }
+          .newStyle1 {
+              background-color: #000000;
+          }
+          .newStyle2 {
+              font-family: "Times New Roman", Times, serif;
+              font-size: 500px;
+              font-weight: bolder;
+              color: #FFFFFF;
+          }
+          .newStyle3 {
+              font-family: "Times New Roman", Times, serif;
+              font-size: xx-large;
+              font-weight: bolder;
+              color: #FFFFFF;
+          }
+          .newStyle4 {
+              font-family: "Times New Roman", Times, serif;
+              font-size: 110px;
+              font-weight: bolder;
+              color: #FFFFFF;
+          }
+          .newStyle5 {
+              font-family: "Times New Roman", Times, serif;
+              font-size: 80px;
+              font-weight: bolder;
+              color: #FFFFFF;
+          }
+        
+          .newStyle6 {
+              background-color: #000000;
+          }
+        
+          .footer {
+              background-color: #000000;
+          }
+          .newStyle7 {
+              background-color: #000000;
+              font-family: "Times New Roman", Times, serif;
+              color: #FFFFFF;
+          }
+        
+          
+        
+          .auto-style2 {
+              width: 117px;
+              height: 300px;
+              font-family:'Times New Roman';
+              color:white;
+              line-height:30px;
+              background-color:black;
+          }
+        
+          
+        
+      </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+ 
+           <div class="wrapper">
+        <div class="newStyle1">
+            <img src="image/slg.png" alt="" style="margin-left: 0px" class="auto-style1"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="newStyle18">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; </span><span class="newStyle5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shoe Land</span>&nbsp;&nbsp;&nbsp;&nbsp;
+        </div>
+            <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+            <br />
+            <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+                <ContentTemplate>
+                    <asp:Timer ID="Timer1" runat="server" Interval="2000" OnTick="Timer1_Tick">
+                    </asp:Timer>
+                    <asp:Image ID="Image1" runat="server" Height="270px" Width="100%" />
+                </ContentTemplate>
+            </asp:UpdatePanel>
+         <div>
+             
+             <ul class="auto-style2">
+                 <li><a href="ahome.aspx">Home</a></li>
+                 <li><a href="#">Category</a></li>
+                 <li><a href="addcategory.aspx">Add Category</a></li>
+                 <li><a href="#">About Us</a></li>
+                 <li><a href="#">Contact Us</a></li>
+                 <li><a href="#">FeedBack</a></li>
+                 <li><a href="#">Product</a></li>
+                 <li><a href="addpro.aspx">Add Product</a></li>
+                 <li><a href="#">Logout</a></li>
+             </ul>
+         </div>
+            <div class="clear"></div>
+        <div class="content">
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+        </div>
+        <div class="clear"></div>
+          <div class="newStyle7">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <asp:Label ID="Label1" runat="server" Text="Label">all Rights Reserve For@ShoeLand</asp:Label>
+        </div>
+            </div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,170 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    
+    <link href="css/mst.css" rel="stylesheet" />
+    
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            height: 107px;
+            width: 187px;
+        }
+        
+        
+        .newStyle1 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: small;
+        }
+        .newStyle2 {
+            font-family: "Times New Roman", Times, serif;
+        }
+        .newStyle3 {
+            font-family: "Times New Roman", Times, serif;
+        }
+        .newStyle5 {
+            font-family: "Times New Roman", Times, serif;
+        }
+        .newStyle4 {
+            font-family: "Times New Roman", Times, serif;
+        }
+        .newStyle6 {
+            font-family: "Times New Roman", Times, serif;
+        }
+        .newStyle7 {
+            font-size: x-large;
+        }
+        .newStyle8 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+        }
+        .newStyle9 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: x-large;
+        }
+        .newStyle10 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+        }
+        .newStyle11 {
+            font-family: "times New Roman", Times, serif;
+        }
+        .newStyle12 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+        }
+        .newStyle13 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+        }
+        .newStyle14 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+        }
+        .newStyle15 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+        }
+        
+        
+        .newStyle16 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+            font-style: italic;
+            color: #FFFFFF;
+        }
+        .newStyle17 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: larger;
+            font-weight: bolder;
+            font-style: normal;
+            color: #FFFFFF;
+        }
+        .newStyle18 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 80px;
+            font-weight: bolder;
+            color: #FFFFFF;
+        }
+        
+        
+        
+        
+        
+        .auto-style2 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: xx-large;
+            text-decoration: none;
+        }
+        .auto-style3 {
+            font-family: "Times New Roman", Times, serif;
+            text-decoration: none;
+        }
+        
+        
+        
+        
+        
+        .newStyle19 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: medium;
+            color: #FFFFFF;
+        }
+        
+        
+        
+        
+        
+    </style>
+</head>
+<body>
+<form id="form1" runat="server">
+    <div class="wrapper">
+        <div class="header">
+            <img src="image/slg.png" alt="" style="margin-left: 0px" class="auto-style1"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span class="newStyle18">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; Shoe Land</span>&nbsp;&nbsp;&nbsp;&nbsp;
+        </div>
+          <div class="menu">  
+              <ul>
+        <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp; <a href="Home.aspx" class="auto-style2" >Home</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </li>
+     <li>&nbsp;&nbsp; <a href="productt.aspx" class="auto-style2" >Product</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </li>
+   <li>&nbsp;&nbsp; <a href="#" class="auto-style2">FeedBack</a></li> 
+   <li><span class="newStyle13">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="category.aspx" class="auto-style3">Category</a></span></li>   
+   <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="about.aspx" class="auto-style2">About Us</a></li> 
+   <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="contact.aspx" class="auto-style2">Contact Us</a></li> 
+   <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="login.aspx" class="auto-style2">Login</a></li> 
+    </ul>
+   
+ </div>
+       
+        <div>
+            <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+            <asp:UpdatePanel ID="UpdatePanel1" runat="server">
+                <ContentTemplate>
+                    <asp:Timer ID="Timer1" runat="server" Interval="2000" OnTick="Timer1_Tick1">
+                    </asp:Timer>
+                    <br />
+                    <asp:Image ID="Image1" runat="server" Height="400px" Width="100%" />
+                </ContentTemplate>
+            </asp:UpdatePanel>
+        </div>
+           <div class="clear"></div>
+        <div class="content">
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+
+
+        </asp:ContentPlaceHolder>
+           </div>
+            <div class="clear"></div>
+        <div class="footer">
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <asp:Label ID="Label1" runat="server" Text="Label" CssClass="newStyle19" >all Rights Reserve For@ShoeLand</asp:Label>
+        </div>
+    </div>
+</form>
+</body>
+</html>
